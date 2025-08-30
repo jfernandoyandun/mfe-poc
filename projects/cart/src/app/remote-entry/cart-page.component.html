@@ -1,0 +1,10 @@
+<h2>Cart</h2>
+<p>This is the Cart remote page.</p>
+
+<ul>
+  <li *ngFor="let i of items">
+    {{ i.name }} - ${{ i.price }}
+  </li>
+</ul>
+
+<p *ngIf="!items.length">Your cart is empty.</p>

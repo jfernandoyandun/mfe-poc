@@ -1,0 +1,9 @@
+<h2>Products</h2>
+<p>This is the Products remote page.</p>
+
+<ul>
+  <li *ngFor="let p of products">
+    {{ p.name }} - ${{ p.price }}
+    <button (click)="add(p)">Add to cart</button>
+  </li>
+</ul>
